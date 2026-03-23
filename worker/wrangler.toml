@@ -1,0 +1,32 @@
+name = "gabs-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# ─── D1 Database ──────────────────────────────────────────────────
+[[d1_databases]]
+binding  = "DB"
+database_name = "gabs-db"
+database_id   = "6cf0e4bf-3078-4c68-acb8-0924d0dc02b3"
+
+# ─── KV Namespace (cache / sessions) ─────────────────────────────
+[[kv_namespaces]]
+binding    = "CACHE"
+id         = "448a6f85c7b74b049a189d6abf47b845"
+preview_id = "448a6f85c7b74b049a189d6abf47b845"
+
+[[r2_buckets]]
+bucket_name = "gabs-images"
+binding = "gabs_images"
+
+# ─── Vars (não-secretos) ─────────────────────────────────────────
+[vars]
+FIREBASE_PROJECT_ID = "gabs-dindin"
+API_BASE_URL   = "https://gabs-api.jeslee940.workers.dev/"
+FRONT_BASE_URL = "https://gabs-app.pages.dev"
+ENVIRONMENT = "production"
+
+# ─── Dev local ───────────────────────────────────────────────────
+[dev]
+port = 8787
+local_protocol = "http"

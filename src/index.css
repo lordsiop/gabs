@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+/* ─── Background global: chocolate/leite líquido ─── 
+body {
+  background-image: url('https://img.freepik.com/fotos-premium/chocolate-e-espremimentos-de-leite-deliciosos_841543-62763.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  backdrop-filter: blur(4px) brightness(0.99) saturate(1.9);
+  background: rgba(253, 242, 248, 0.4);  
+  pointer-events: none;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+*/

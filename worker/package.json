@@ -1,0 +1,17 @@
+{
+    "name": "gabs-worker",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "wrangler dev",
+        "deploy": "wrangler deploy",
+        "migrate:local": "wrangler d1 migrations apply gabs-db --local",
+        "migrate:remote": "wrangler d1 migrations apply gabs-db --remote",
+        "db:create": "wrangler d1 create gabs-db"
+    },
+    "devDependencies": {
+        "@cloudflare/workers-types": "^4.20241230.0",
+        "typescript": "~5.8.2",
+        "wrangler": "^4.73.0"
+    }
+}
